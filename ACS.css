@@ -1,0 +1,265 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Imagen de Fondo*/
+.header{
+    background-image: url(IMG/mzt.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    position: relative;
+    min-height: 100vh;
+    align-items: center;
+}
+
+.menu{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    color:aliceblue;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Mover la barra de navegación arriba*/
+.menu .navbar ul li{
+    position: relative;
+    float: left;
+}
+
+/* Color de las letras de la barra de navegacion */
+.menu .navbar ul li a{
+    font-size: 20px;
+    padding: 20px;
+    color: #FFF8DE;
+    display: inline-block;
+    font-weight: bold;
+}
+
+/* Color que tendran las letras al pasar le mouse sobre ellas */
+.menu .navbar ul li a:hover{
+    color: #FEEE91;
+}
+
+.icons{
+    display: flex;
+}
+
+.icons i{
+    font-size: 25px;
+    /* Color del icono */
+    color:aliceblue;
+    margin-right: 15px;
+    /* Aparece manita sobre el icono */
+    cursor: pointer;
+}
+
+.icons i:hover{
+    /* Color que tendra el icono al pasar sobre el */
+    color: blue;
+}
+
+#menu{
+    /* ocultar el checkbox */
+    display: none;
+}
+
+.menu-icono{
+    width: 25px;
+}
+
+.menu label{
+    cursor: pointer;
+    display: none;
+}
+
+.header-txt{
+    width: 40%;
+}
+
+.header-txt h1{
+    font-size: 90px;
+    line-height: 80px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #25343F;
+    margin-bottom: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.header-txt p{
+    font-size: 18px;
+    color: aliceblue;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.btn-1{
+    font-size: 20px;
+    display: inline-block;
+    padding: 13px 20px;
+    border-radius: 25px;
+    text-transform: uppercase;
+    color: aliceblue;
+    background-color: rgb(58, 158, 158);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.btn-1:hover{
+    background-color: rgb(34, 51, 52);
+}
+
+.images{
+    width: 800px;
+    height: 330px;
+    position: absolute;
+    right: 0;
+}
+
+.swiper{
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.swiper-slide h3{
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    text-transform: uppercase;
+}
+
+.swiper-slide img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.rows{
+    width: 180px;
+    position: absolute;
+    right: 620px;
+    bottom: 280px;
+}
+
+.swiper-buttonn-prev{
+    height: 50px;
+    width: 50px;
+    border: 2px solid;
+    border-radius: 50%;
+    font-size: 15px;
+}
+
+.swiper-buttonn-next{
+    height: 50px;
+    width: 50px;
+    border: 2px solid;
+    border-radius: 50%;
+    font-size: 15px;
+}
+
+.swiper-buttonn-prev::after{
+    font-size: 25px;
+    color: aliceblue;
+
+}
+
+.swiper-buttonn-next::after{
+    font-size: 25px;
+    color: aliceblue;
+}
+
+@media(max-width:991px){
+    .menu{
+        padding: 30px;
+    }
+    .menu label{
+        display: initial;
+    }
+
+    .menu .navbar{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: green;
+        backdrop-filter: blur(5px);
+        display: none;
+    }
+
+    .menu .navbar ul li{
+        width: 100%;
+    }
+
+    #menu:checked ~ .navbar{
+        display: initial;
+    }
+
+    .icons{
+        display: none;
+    }
+
+    .header{
+        padding: 80px 30px 50px 30px;
+        align-items: self-start;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header-txt{
+        text-align: center;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .header-txt h1{
+        margin-bottom: 10px;
+    }
+
+    .images{
+        position: initial;
+        width: 300px;
+        height: 300px;
+    }
+
+    .rows{
+        display: none;
+    }
+
+}
+
